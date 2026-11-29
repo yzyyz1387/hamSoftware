@@ -24,5 +24,4 @@ async def get_url_status_code(url):
 
 if __name__ == "__main__":
     import asyncio
-    loop = asyncio.get_event_loop()
-    loop.run_until_complete(get_status('res-web.json'))
+    asyncio.run(get_status('res-web.json'))
