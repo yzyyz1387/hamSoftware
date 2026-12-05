@@ -59,7 +59,7 @@
         "platform": "WEB",
         "url": "https://forum.hamcq.cn/",
         "related-url": "https://forum.hamcq.cn/p/14-app-hamcq",
-        "status": 403
+        "status": 200
     },
     "CQID": {
         "name": "cqid.cn",
@@ -190,7 +190,7 @@
         "ver": ".",
         "platform": "WEB",
         "url": "https://logbook.qsl.pub",
-        "status": 301
+        "status": "unknown"
     },
     "QSL认证系统": {
         "name": "QSL认证系统",
@@ -200,6 +200,6 @@
         "ver": ".",
         "platform": "WEB",
         "url": "https://qcs.qsl.pub",
-        "status": 301
+        "status": "unknown"
     }
 }
