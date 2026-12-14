@@ -180,7 +180,7 @@
         "ver": ".",
         "platform": "WEB",
         "url": "https://lcwo.net/",
-        "status": 200
+        "status": "unknown"
     },
     "Ham通联日志": {
         "name": "Ham通联日志",
